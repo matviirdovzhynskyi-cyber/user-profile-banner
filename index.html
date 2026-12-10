@@ -1,1 +1,42 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile Banner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <article class="profile-card" aria-labelledby="profile-name">
+    <header class="profile-info">
+      <span class="avatar" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="7" r="4"/>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+        </svg>
+      </span>
+
+      <div class="profile-details">
+        <h2 id="profile-name">Матвій</h2>
+        <span class="role">Student</span>
+        <p class="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Online
+        </p>
+      </div>
+    </header>
+
+    <button type="button" class="follow-button"
+            aria-pressed="false"
+            aria-label="Підписатися — підписка на профіль Матвія">
+      Підписатися
+    </button>
+  </article>
+
+</body>
+</html>
+
